@@ -3,7 +3,7 @@
 Static archival copy of the Elara jewellery website, extracted from the Framer-published reference site for preservation and review. Elara is a paid Framer template (listed at $59, by Krutik Maru); see the licence note below.
 
 - Source URL: https://elara.framer.website/
-- Live copy: https://abizglobalservices.github.io/FashionHood/?v=4
+- Live copy: https://abizglobalservices.github.io/FashionHood/?v=5
 - Pages: 52 (Home, 4 collection pages, Elara Club, Contact, Privacy Policy, Terms and Conditions, Stories, 38 product pages, 4 story articles) plus a 404 page
 
 ## Legal note

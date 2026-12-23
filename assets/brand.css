@@ -1,0 +1,49 @@
+/* FASHION HOOD brand layer: maroon #36020F, gold #E3C07D, deep gold #7A5514 */
+:root{--fh-maroon:#36020F;--fh-gold:#E3C07D;--fh-gold-deep:#7A5514}
+#__framer-badge-container{display:none!important}
+#fh-preloader{position:fixed;inset:0;z-index:2147483000;background:#36020F;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;transition:opacity .65s ease,visibility .65s}
+#fh-preloader.fh-done{opacity:0;visibility:hidden;pointer-events:none}
+#fh-preloader img{width:min(300px,62vw);height:auto;display:block;animation:fh-rise 1.4s ease both}
+#fh-preloader .fh-pre-line{width:min(220px,48vw);height:1px;background:rgba(227,192,125,.28);overflow:hidden;position:relative}
+#fh-preloader .fh-pre-line i{position:absolute;inset:0;background:linear-gradient(90deg,transparent,#E3C07D,transparent);transform:translateX(-100%);animation:fh-shimmer 1.5s ease-in-out infinite}
+#fh-preloader .fh-pre-word{color:#E3C07D;font-family:Inter,system-ui,sans-serif;font-size:12px;letter-spacing:.42em;text-transform:uppercase;text-indent:.42em;animation:fh-pulse 1.8s ease-in-out infinite}
+@keyframes fh-rise{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:none}}
+@keyframes fh-shimmer{to{transform:translateX(100%)}}
+@keyframes fh-pulse{0%,100%{opacity:.55}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){#fh-preloader img,#fh-preloader .fh-pre-line i,#fh-preloader .fh-pre-word{animation:none}}
+.fh-brand-logo{height:38px;width:auto;display:block;border-radius:7px;flex:none}
+.fh-brand-link p{text-transform:uppercase!important;letter-spacing:.07em;color:#36020F!important}
+#fh-zeesy .fh-marquee{text-transform:uppercase}
+.fh-foot-logo{width:150px;height:auto;display:block;border-radius:12px;margin-bottom:22px}
+/* Brand colours on the home layout sections, layout and animation untouched */
+#fh-zeesy .fh-eyebrow{color:#7A5514}
+#fh-zeesy .fh-light{color:#E3C07D}
+#fh-zeesy .fh-head h2,#fh-zeesy .fh-center-title,#fh-zeesy .fh-explore h2,#fh-zeesy .fh-faq-left h2{color:#36020F}
+#fh-zeesy .fh-viewall{border-bottom-color:#7A5514;color:#36020F}
+#fh-zeesy .fh-deal-dark{background:#36020F;color:#F3E3C2}
+#fh-zeesy .fh-deal-pink{background:#F7E8EA;color:#36020F;border-color:#E4CBD2}
+#fh-zeesy .fh-pill{background:#36020F;color:#F3E3C2}
+#fh-zeesy .fh-pill-gold{background:#E3C07D;color:#36020F}
+#fh-zeesy .fh-card-price{color:#36020F}
+#fh-zeesy .fh-card-cat{color:#7A5514}
+#fh-zeesy .fh-badge{color:#36020F}
+#fh-zeesy .fh-benefit{border-color:#E7D9BE;background:#FCF8F0}
+#fh-zeesy .fh-benefit h3{color:#36020F}
+#fh-zeesy .fh-explore nav a{border-color:#DCC9A3;color:#36020F}
+#fh-zeesy .fh-faq-item{border-bottom-color:#E7D9BE}
+#fh-zeesy .fh-footer{background:#36020F;color:#F3E3C2}
+#fh-zeesy .fh-news input{border-color:rgba(227,192,125,.45);color:#FFF8EA}
+#fh-zeesy .fh-news button{background:#E3C07D;color:#36020F}
+#fh-zeesy .fh-foot-cols h3{color:#E3C07D}
+#fh-zeesy .fh-foot-bottom{border-top-color:rgba(227,192,125,.25)}
+#fh-zeesy .fh-marquee{color:rgba(227,192,125,.16)}
+/* Home footer must fit 320px: columns wrap, nothing clipped on the right */
+#fh-zeesy .fh-foot-top{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+#fh-zeesy .fh-foot-cols{grid-template-columns:repeat(3,minmax(0,1fr))}
+#fh-zeesy .fh-foot-top h2{overflow-wrap:break-word}
+@media(max-width:560px){
+ #fh-zeesy .fh-foot-top{grid-template-columns:minmax(0,1fr)}
+ #fh-zeesy .fh-foot-cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #fh-zeesy .fh-news{max-width:100%}
+ #fh-zeesy .fh-foot-bottom{flex-wrap:wrap;gap:8px}
+}
