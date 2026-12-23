@@ -1,16 +1,6 @@
-/* FASHION HOOD brand layer: maroon #36020F, gold #E3C07D, deep gold #7A5514, page background #e8bb8d (Sardar, 2026-12-23) */
-:root{--fh-maroon:#36020F;--fh-gold:#E3C07D;--fh-gold-deep:#7A5514;--fh-bg:#e8bb8d;
- --token-5fb84072-84ef-4acf-aa48-88e76b768fa8:#e8bb8d!important;
- --token-f0857984-2dda-4cb2-9443-7c795673c795:#e8bb8d!important;
- --token-3b841d41-cf18-4af2-9e31-7b9d14285ec0:#eec9a0!important;
- --token-5a6926dc-ad12-4410-940d-7a68c8f51c85:#e5b483!important}
-html,body{background:#e8bb8d!important}
-#fh-zeesy{background:#e8bb8d!important}
-#fh-zeesy .fh-cat span,#fh-zeesy .fh-card-img,#fh-zeesy .fh-story span{background:#dfae7d}
-#fh-zeesy .fh-badge{background:#f7e3c8}
-#fh-zeesy .fh-quick{background:rgba(247,227,200,.95)}
-#fh-zeesy .fh-benefit{background:#f0cda3}
-#fh-zeesy .fh-deal-pink{background:#eec9a8}
+/* FASHION HOOD brand layer: maroon #36020F, gold #E3C07D, deep gold #7A5514.
+   Page background pehle wala safed hai, #e8bb8d Sardar ne revert kar diya 2026-12-23. */
+:root{--fh-maroon:#36020F;--fh-gold:#E3C07D;--fh-gold-deep:#7A5514}
 #fh-zeesy.fh-footer-only{background:transparent!important}
 #fh-zeesy.fh-footer-only .fh-footer{margin-top:0}
 #__framer-badge-container{display:none!important}

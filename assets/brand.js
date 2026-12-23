@@ -63,7 +63,7 @@ function addLogos(){
   if(foot&&!foot.querySelector(".fh-foot-logo")){
     var f=document.createElement("img");
     f.className="fh-foot-logo";
-    f.src=ROOT+"assets/brand/logo.jpg?v=6";
+    f.src=ROOT+"assets/brand/logo.jpg?v=7";
     f.alt="FASHION HOOD logo";
     f.loading="lazy";
     foot.insertBefore(f,foot.firstChild);
@@ -79,7 +79,7 @@ function siteFooter(){
   if(isHomePage()){if(existing)existing.remove();return;}
   if(!document.querySelector('link[data-fh-zeesy-css]')){
     var l=document.createElement("link");
-    l.rel="stylesheet";l.href=ROOT+"assets/zeesy-home.css?v=6";l.setAttribute("data-fh-zeesy-css","1");
+    l.rel="stylesheet";l.href=ROOT+"assets/zeesy-home.css?v=7";l.setAttribute("data-fh-zeesy-css","1");
     document.head.appendChild(l);
   }
   document.querySelectorAll("footer:not(.fh-footer),[data-framer-name='Footer']").forEach(function(f){
@@ -111,37 +111,11 @@ function nameContrast(){
   brand.classList.toggle("fh-name-light",light);
 }
 window.addEventListener("scroll",function(){nameContrast();},{passive:true});
-/* Page background #e8bb8d wherever the site was white (Sardar, 2026-12-23) */
-function paintBackground(){
-  var els=document.querySelectorAll("section,div,header,nav,main,article,aside,a,button,input,textarea,select");
-  for(var i=0;i<els.length;i++){
-    var el=els[i];
-    if(el.closest("#fh-preloader")||el.closest(".fh-footer"))continue;
-    var bg=getComputedStyle(el).backgroundColor;
-    if(bg==="rgb(255, 255, 255)"){
-      el.style.setProperty("background-color",el.tagName==="INPUT"||el.tagName==="TEXTAREA"?"#f7e3c8":"#e8bb8d","important");
-    }else if(bg==="rgb(245, 245, 245)"||bg==="rgb(232, 232, 232)"){
-      el.style.setProperty("background-color","#eec9a0","important");
-    }
-  }
-  /* Difference-blend headlines: colour matched to the new background so
-     they read dark on #e8bb8d and light over dark pictures, as before */
-  var blends=document.querySelectorAll("div");
-  for(var j=0;j<blends.length;j++){
-    if(getComputedStyle(blends[j]).mixBlendMode==="difference"){
-      blends[j].style.setProperty("color","#e8bb8d","important");
-      blends[j].querySelectorAll("p,span,h1,h2,h3").forEach(function(n){
-        n.style.setProperty("color","#e8bb8d","important");
-      });
-    }
-  }
-}
 function run(){
   swapText(document.body);
   cleanBadge();
   siteFooter();
   addLogos();
-  paintBackground();
   nameContrast();
   var t=document.title.split("Elara").join("FASHION HOOD");
   if(t==="Fashion Hood")t="FASHION HOOD";
