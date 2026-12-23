@@ -1,0 +1,2 @@
+import{Aa as r}from"./chunk-CU2W6N6U.mjs";r.loadFonts([]);var o=[{explicitInter:!0,fonts:[]}],s=[".framer-G6jd3 .framer-styles-preset-1l7848s:not(.rich-text-wrapper), .framer-G6jd3 .framer-styles-preset-1l7848s.rich-text-wrapper a { --framer-link-current-text-decoration: underline; --framer-link-hover-text-decoration: underline; --framer-link-text-decoration: none; }"],i="framer-G6jd3";export{o as a,s as b,i as c};
+//# sourceMappingURL=chunk-KZI2GZBV.mjs.map
