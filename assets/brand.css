@@ -1,5 +1,18 @@
-/* FASHION HOOD brand layer: maroon #36020F, gold #E3C07D, deep gold #7A5514 */
-:root{--fh-maroon:#36020F;--fh-gold:#E3C07D;--fh-gold-deep:#7A5514}
+/* FASHION HOOD brand layer: maroon #36020F, gold #E3C07D, deep gold #7A5514, page background #e8bb8d (Sardar, 2026-12-23) */
+:root{--fh-maroon:#36020F;--fh-gold:#E3C07D;--fh-gold-deep:#7A5514;--fh-bg:#e8bb8d;
+ --token-5fb84072-84ef-4acf-aa48-88e76b768fa8:#e8bb8d!important;
+ --token-f0857984-2dda-4cb2-9443-7c795673c795:#e8bb8d!important;
+ --token-3b841d41-cf18-4af2-9e31-7b9d14285ec0:#eec9a0!important;
+ --token-5a6926dc-ad12-4410-940d-7a68c8f51c85:#e5b483!important}
+html,body{background:#e8bb8d!important}
+#fh-zeesy{background:#e8bb8d!important}
+#fh-zeesy .fh-cat span,#fh-zeesy .fh-card-img,#fh-zeesy .fh-story span{background:#dfae7d}
+#fh-zeesy .fh-badge{background:#f7e3c8}
+#fh-zeesy .fh-quick{background:rgba(247,227,200,.95)}
+#fh-zeesy .fh-benefit{background:#f0cda3}
+#fh-zeesy .fh-deal-pink{background:#eec9a8}
+#fh-zeesy.fh-footer-only{background:transparent!important}
+#fh-zeesy.fh-footer-only .fh-footer{margin-top:0}
 #__framer-badge-container{display:none!important}
 #fh-preloader{position:fixed;inset:0;z-index:2147483000;background:#36020F;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;transition:opacity .65s ease,visibility .65s}
 #fh-preloader.fh-done{opacity:0;visibility:hidden;pointer-events:none}
@@ -11,8 +24,12 @@
 @keyframes fh-shimmer{to{transform:translateX(100%)}}
 @keyframes fh-pulse{0%,100%{opacity:.55}50%{opacity:1}}
 @media(prefers-reduced-motion:reduce){#fh-preloader img,#fh-preloader .fh-pre-line i,#fh-preloader .fh-pre-word{animation:none}}
-.fh-brand-logo{height:38px;width:auto;display:block;border-radius:7px;flex:none}
-.fh-brand-link p{text-transform:uppercase!important;letter-spacing:.07em;color:#36020F!important}
+/* Header name only: elegant serif, a little bigger, maroon on white */
+.fh-brand-link{white-space:nowrap}
+.fh-brand-link p{font-family:Georgia,"Playfair Display","Times New Roman",serif!important;font-size:clamp(19px,2.4vw,26px)!important;font-weight:600!important;line-height:1.1!important;text-transform:uppercase!important;letter-spacing:.16em;color:#36020F!important;white-space:nowrap}
+@media(max-width:400px){.fh-brand-link p{font-size:18px!important;letter-spacing:.12em}}
+/* Name over a dark hero image: gold so it stays readable, maroon elsewhere */
+.fh-brand-link.fh-name-light p{color:#E3C07D!important;text-shadow:0 1px 10px rgba(0,0,0,.45)}
 #fh-zeesy .fh-marquee{text-transform:uppercase}
 .fh-foot-logo{width:150px;height:auto;display:block;border-radius:12px;margin-bottom:22px}
 /* Brand colours on the home layout sections, layout and animation untouched */
@@ -41,6 +58,11 @@
 #fh-zeesy .fh-foot-top{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
 #fh-zeesy .fh-foot-cols{grid-template-columns:repeat(3,minmax(0,1fr))}
 #fh-zeesy .fh-foot-top h2{overflow-wrap:break-word}
+@media(max-width:900px){
+ #fh-zeesy .fh-foot-top{grid-template-columns:minmax(0,1fr)}
+ #fh-zeesy .fh-foot-cols{gap:32px}
+ #fh-zeesy .fh-foot-cols h3{letter-spacing:.1em;white-space:nowrap}
+}
 @media(max-width:560px){
  #fh-zeesy .fh-foot-top{grid-template-columns:minmax(0,1fr)}
  #fh-zeesy .fh-foot-cols{grid-template-columns:repeat(2,minmax(0,1fr))}
